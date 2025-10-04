@@ -12,7 +12,7 @@
 
 .main {
   background-color: rgb(52, 54, 65);
-  width: 1249px;
+  width: 1264px;
   height: 933px;
   margin: -21px;
   padding: 60px;
@@ -478,7 +478,7 @@ p {
 @media screen and (max-width:412px) {
   .main {
    background-color: rgb(52, 54, 65);
-    width: 308px;
+    width: 322px;
     height: 779px;
   }
       .container {
@@ -491,7 +491,7 @@ p {
         align-items: flex-start;
 
       
-margin-t op: -17px;
+margin-top: -17px;
     }
   .navbar {
     display: flex;
@@ -559,6 +559,15 @@ margin-t op: -17px;
     margin-left: -12px;
     align-items: flex-start;
   }
+  .james-adam {
+
+  display: flex;
+  flex-direction: column;
+  width: 380px;
+  height: 345px;
+
+
+}
 
   .james-heading {
     color: white;
@@ -599,9 +608,14 @@ margin-t op: -17px;
   .rightAeros {
     align-self: center;
     margin-top: -26px;
-    margin-left: -166px;
+    margin-left: -143px;
     height: 31px;
   }
+  .section2 {
+    align-items: center;
+    width: 588px;
+    height: 380px;
+}
 
   .servicesdescription {
     color: white;
@@ -721,7 +735,7 @@ display: flex;
 
 
   .box1 {
-  width: 371px;
+  width: 385px;
     height: 379px;
     padding-left: 47px;
     background:rgb(52, 54, 65);
